@@ -2,3 +2,5 @@
 1 lime
 1,5 tomat
 1 båt hvitløk
+2 klyper salt
+1 klype pepper
